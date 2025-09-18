@@ -1,0 +1,25 @@
+{
+   "background": {
+      "page": "background/background.html"
+   },
+   "browser_action": {
+      "default_icon": "assets/ghunt_square.png",
+      "default_popup": "popup/interface.html",
+      "default_title": "GHunt Companion"
+   },
+   "content_scripts": [ {
+      "js": [ "lib/browser-polyfill.min.js" ],
+      "matches": [ "*://*.google.com/*" ]
+   } ],
+   "description": "Load all needed cookies to use GHunt peacefully.",
+   "icons": {
+      "48": "assets/ghunt_square.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAi8JW9HPXo3ZO3C6QPLAMmmRaNqsuHVhI67az9uIPm0ELeA1Nv9gXtIEw4AD0Wa3wuWRdnMyHGiTSz6XCdrFc+S2MF17kGgpk+7vFU56Ch8Gy7U1l3QkXeo4SuB9jyC7DwaYoNUmVq3b0blxHE0IebM9ukSD0HQejJ74QqsGeBPgXeRF9mzX7Bn1438hhQlmNc97mzcC68THhEvZVETlkdRI+1/2l2AL5w29p9DCLlsxWFtsKJJ93Y6tWibDDKv0cyZ+8gshJQuuMDIRtnEQzfk8L4N573yT2kD7srb+L4qyFM/fjUB332gLu6R2x5Ha8TfZ1R8JCLtTMBUP0+8jXgQIDAQAB",
+   "manifest_version": 2,
+   "name": "GHunt Companion",
+   "permissions": [ "webRequest", "webRequestBlocking", "*://*.google.com/*", "storage", "cookies" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.0.0",
+   "web_accessible_resources": [ "popup/interface.html" ]
+}
